@@ -1,7 +1,5 @@
 ---
 content_type: page
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Readings
 ocw_type: CourseSection
@@ -16,7 +14,7 @@ Main Texts
 
 MacKenzie, Nancy R_. Science and Technology Today: Readings for Writers_. New York, NY: Bedford/St. Martin's Press, 1994. ISBN: 9780312096922.
 
-Harris, Jr., Charles E., Michael S. Pritchard, and Michael J. Rabins. _Engineering Ethics: Concepts and Cases_. 3rd ed. Belmont, CA: Thomson/Wadsworth, 2004. ISBN: 9780534605797. (See the book's [companion site](http://www.wadsworth.com/cgi-wadsworth/course_products_wp.pl?fid=M20b&product_isbn_issn=0534605796&discipline_number=5) for brief summaries of some of the cases.)
+Harris, Jr., Charles E., Michael S. Pritchard, and Michael J. Rabins. _Engineering Ethics: Concepts and Cases_. 3rd ed. Belmont, CA: Thomson/Wadsworth, 2004. ISBN: 9780534605797. (See the book's {{% resource_link "c41301a8-e4e2-49ac-8c73-289a613a1dcc" "companion site" %}} for brief summaries of some of the cases.)
 
 Readings by Session
 -------------------
@@ -81,7 +79,7 @@ Case Discussion: The Hyatt Regency Walkways Collapse
 
 {{< tdclose >}}
 {{< tdopen >}}
-Hyatt Regency Case [description](http://www.engineering.com/Library/ArticlesPage/tabid/85/ArticleID/175/Hyatt-Regency-Walkway-Collapse.aspx) and [pictures](https://interestingengineering.com/understanding-hyatt-regency-walkway-collapse).
+Hyatt Regency Case {{% resource_link "3df6a974-a2d4-41cb-a46a-2299d1b7b7a5" "description" %}} and {{% resource_link "a400b479-6537-4e98-b7f1-f091fc9d18be" "pictures" %}}.
 {{< tdclose >}}
 {{< tdopen >}}
  
@@ -164,7 +162,7 @@ Correspondence: Letters and Cover Letters (cont.)
 
 "Aftermath of Chernobyl." In _Engineering Ethics_.
 
-Gopen, George D., and Judith A. Swan. "[The Science of Scientific Writing](http://www.americanscientist.org/issues/feature/the-science-of-scientific-writing/1)." _American Scientist_ 78 (November-December 1990): 550-558.
+Gopen, George D., and Judith A. Swan. "{{% resource_link "e3af5893-3809-44b6-bf22-0b9e0fce5ce7" "The Science of Scientific Writing" %}}." _American Scientist_ 78 (November-December 1990): 550-558.
 
 
 {{< tdclose >}}
@@ -197,7 +195,7 @@ Elshtain, Jean Bethke. "Why Worry About the Animals?" In _Science and Technology
 
 Karpati, Ron. "A Scientist: 'I Am the Enemy.'" In _Science and Technology Today_. (Originally published in _Newsweek_, 18 December, 1989.)
 
-MIT Careers Office: Career Development Workbook ([PDF - 2.2 MB](http://web.mit.edu/career/www/students/workbook.pdf))
+MIT Careers Office: Career Development Workbook ({{% resource_link "71d2d282-9247-41e4-a42d-6f8d2a546bb0" "PDF - 2.2 MB" %}})
 
 
 {{< tdclose >}}
@@ -367,7 +365,7 @@ Overview of Sample Literature Reviews ({{% resource_link c57072e7-1850-65ab-904a
 Library Visit
 {{< tdclose >}}
 {{< tdopen >}}
-[MIT Libraries: Barton Basics](http://library.mit.edu/F/GMMGAS78DXHNAXEJ64FTCMMMGBFEH9E6NF2EB6J28NPSIK7AN6-03986?RN=514578602)
+{{% resource_link "b1f70d95-b704-437f-846a-19c5cf283d44" "MIT Libraries: Barton Basics" %}}
 {{< tdclose >}}
 {{< tdopen >}}
  
@@ -392,11 +390,11 @@ Structuring the Paper (Writing the Introduction, Body, and Conclusion)
 
 ### Sample Literature Reviews
 
-[Language and Gender: A Brief Literature Review](http://www4.caes.hku.hk/acadgrammar/litrev/examples/litex3com.htm)
+{{% resource_link "13f6c298-29ad-4f63-a79e-8cbf4725369e" "Language and Gender: A Brief Literature Review" %}}
 
-Apes and Langauge: Literature Review ([PDF](http://www.dianahacker.com/pdfs/Hacker-Shaw-APA.pdf)) from the [official Web site for Diane Hacker](http://www.dianahacker.com/), author of _A Pocket Style Manual_ (please see {{% resource_link 995b2dc7-478d-924f-a0ce-bad20b8aa1a5 "study materials" %}} for more information)
+Apes and Langauge: Literature Review ({{% resource_link "b09bcc90-fe12-488f-8480-5324905b36c4" "PDF" %}}) from the {{% resource_link "3edce4ad-3197-4e59-ae25-6d9d11493da8" "official Web site for Diane Hacker" %}}, author of _A Pocket Style Manual_ (please see {{% resource_link 995b2dc7-478d-924f-a0ce-bad20b8aa1a5 "study materials" %}} for more information)
 
-Adolescent Depression ([PDF](http://owl.english.purdue.edu/workshops/hypertext/apa/print/papers/litreview.pdf)) from [Purdue University Online Writing Lab (OWL)](http://owl.english.purdue.edu/owl/)
+Adolescent Depression ({{% resource_link "cb368236-395d-4efd-8485-634e5e81217e" "PDF" %}}) from {{% resource_link "cd9bb6f9-888a-4208-b4a2-e24187e20bd5" "Purdue University Online Writing Lab (OWL)" %}}
 
 
 {{< tdclose >}}

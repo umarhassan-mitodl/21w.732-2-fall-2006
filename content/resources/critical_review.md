@@ -5,8 +5,6 @@ description: This resource contains information about Reading the Texts Critical
 file: /courses/21w-732-2-introduction-to-technical-communication-ethics-in-science-and-technology-fall-2006/07d3c750f4a7bdfcb34d0ad29d3bef54_critical_review.pdf
 file_size: 13441
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Assignments
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

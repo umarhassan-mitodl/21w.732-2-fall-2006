@@ -1,7 +1,5 @@
 ---
 content_type: page
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Projects
 ocw_type: CourseSection
@@ -16,7 +14,7 @@ Students read and discussed case studies throughout the course. They were divide
 
 All case studies were from Harris, Charles E. Jr., Michael S. Pritchard, and Michael J. Rabins. _Engineering Ethics: Concepts and Cases_. 3rd ed. Belmont, CA: Thomson/Wadsworth, 2004. ISBN: 9780534605797.
 
-(See the [_Engineering Ethics_ Companion Site](http://www.wadsworth.com/cgi-wadsworth/course_products_wp.pl?fid=M20b&product_isbn_issn=0534605796&discipline_number=5) for complementary texts.)
+(See the {{% resource_link "c41301a8-e4e2-49ac-8c73-289a613a1dcc" "_Engineering Ethics_ Companion Site" %}} for complementary texts.)
 
 The case studies were:
 

@@ -4,8 +4,6 @@ description: This resource contains the problem statement.
 file: /courses/21w-732-2-introduction-to-technical-communication-ethics-in-science-and-technology-fall-2006/f2b657b55b2d5e824ea7fd7d380e314c_paper4_energy.pdf
 file_size: 94835
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Assignments
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

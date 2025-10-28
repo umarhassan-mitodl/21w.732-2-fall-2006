@@ -5,8 +5,6 @@ description: Sample work for the formal paper assignment submitted by an anonymo
 file: /courses/21w-732-2-introduction-to-technical-communication-ethics-in-science-and-technology-fall-2006/f9a49dd968fb054ef5065e693c5ce6c3_paper2_stem.pdf
 file_size: 19990
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Assignments
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

@@ -5,8 +5,6 @@ description: This resouU.S. Involvement rse contains Background and History, Inf
 file: /courses/21w-732-2-introduction-to-technical-communication-ethics-in-science-and-technology-fall-2006/e174c149930cf9fbe5bf37042380b419_paper3_overpop.pdf
 file_size: 30460
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Assignments
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

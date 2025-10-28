@@ -4,8 +4,6 @@ description: This resource contains Abstract, Background, Problem Statement.
 file: /courses/21w-732-2-introduction-to-technical-communication-ethics-in-science-and-technology-fall-2006/ed1900b840970748ed4e7b005263d528_wkshp4_proposal.pdf
 file_size: 14956
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Assignments
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

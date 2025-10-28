@@ -5,8 +5,6 @@ description: 'This resource contains Self-Assessment: Rules of Citation, Accepta
 file: /courses/21w-732-2-introduction-to-technical-communication-ethics-in-science-and-technology-fall-2006/5908cc63ba5a37bd41beed7c13f8e41d_citing_sources.pdf
 file_size: 27248
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types: []
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/
 ocw_type: OCWFile
